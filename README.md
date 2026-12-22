@@ -10,4 +10,4 @@ Which antibiotics show the highest resistance rates in *Escherichia coli* isolat
 - `docs/`: reports and web page
 
 ## Status
-This Work is in progress. The dataset has not been selected yet.
+This work is in progress. The dataset has not been selected yet.
